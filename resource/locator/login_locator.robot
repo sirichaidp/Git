@@ -1,0 +1,2 @@
+*** Variables ***
+${loginLocator}   txtUser=user
