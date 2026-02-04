@@ -1,0 +1,10 @@
+*** Settings ***
+Library   SeleniumLibrary
+
+*** Variables ***
+${url}   https://training-platform.doppio-tech.com/
+${browser}    chrome
+
+*** Test Case ***
+Verify training platform website is running
+    Open browser    ${url}   ${browser}
